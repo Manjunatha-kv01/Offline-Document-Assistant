@@ -1,0 +1,9 @@
+ollama
+gradio>=4.0.0
+chromadb
+sentence-transformers
+PyMuPDF
+pdfplumber
+tiktoken
+torch
+requests
